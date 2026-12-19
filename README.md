@@ -2,6 +2,14 @@
 
 PairSync is a Windows desktop app for syncing a folder between two PCs on the same local network. Compare changes before transferring files, or choose one PC as the source for a one-way replacement. Files travel directly between the two PCs over an encrypted connection.
 
+## Screenshots
+
+| Folder comparison · Dark CRT | Transfer progress · Light |
+| --- | --- |
+| [![Reviewing files to copy or recycle](docs/screenshots/compare.png)](docs/screenshots/compare.png) | [![Transferring assets/banner.png at 72%](docs/screenshots/transfer.png)](docs/screenshots/transfer.png) |
+
+*Captured with sample data. Click either screenshot to view it at full size.*
+
 ## First sync
 
 The interface is in Russian. For a first run, try two test folders with a few files each.
