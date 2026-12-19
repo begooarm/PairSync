@@ -1,0 +1,24 @@
+[package]
+name = "pairsync"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+anyhow = "1"
+blake3 = { version = "1", features = ["pure"] }
+eframe = { version = "0.31.1", default-features = false, features = ["default_fonts", "glow"] }
+if-addrs = "0.13"
+rfd = "0.15"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+snow = "0.9"
+tempfile = "3"
+trash = "5"
+
+[profile.release]
+opt-level = "s"
+strip = true
+panic = "abort"
+
+[profile.dev]
+debug = 0

@@ -1,0 +1,6 @@
+/target/
+/rustup-init.exe
+/PairSync.exe
+*.log
+
+/PairSync.exe.lnk
